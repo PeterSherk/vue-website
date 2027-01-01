@@ -29,7 +29,7 @@ describe('Coding.vue tests', () => {
 		await codingWrapper.setData({ loading: true })
 		await codingWrapper.vm.$nextTick()
 		expect(codingWrapper.findComponent(Loader).exists()).toBe(true)
-	});
+	})
 
 	test('displays error message when API call fails', async () => {
 		await codingWrapper.setData({ errored: true, loading: false })
@@ -54,6 +54,5 @@ describe('Coding.vue tests', () => {
 		await codingWrapper.setData({ projects, loading: false })
 		await codingWrapper.vm.$nextTick()
 		expect(codingWrapper.find('h1.title.is-4').text()).toBe('No projects available.')
-
 	})
 })

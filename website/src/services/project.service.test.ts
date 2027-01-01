@@ -1,3 +1,5 @@
+// @vitest-environment node
+
 // sum.test.js
 import { expect, test } from 'vitest'
 import ProjectService from './project.service'

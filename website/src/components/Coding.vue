@@ -93,7 +93,7 @@ export default {
 </script>
 
 <style lang="scss">
-	.coding__box {
-		min-height: 240px;
-	}
+.coding__box {
+	min-height: 240px;
+}
 </style>
